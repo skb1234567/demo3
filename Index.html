@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>ALHARBI TRAVEL – Travel Agency ERP & Accounting</title>
+<title>ALHARBI TRAVEL â€“ Travel Agency ERP & Accounting</title>
 <!-- Google Fonts & Remix Icons -->
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
@@ -1669,7 +1669,7 @@
     document.getElementById("invDispPnr").textContent = inv.pnrNumber;
     document.getElementById("invDispTicket").textContent = inv.ticketNumber;
     document.getElementById("invDispAirline").textContent = inv.airline;
-    document.getElementById("invDispRoute").textContent = inv.fromCity + " ? " + inv.toCity;
+    document.getElementById("invDispRoute").textContent = inv.fromCity + " â†’ " + inv.toCity;
     document.getElementById("invDispTripType").textContent = inv.tripType;
     document.getElementById("invDispTravelDate").textContent = inv.travelDate;
     document.getElementById("invDispReturnDate").textContent = inv.returnDate || "-";
@@ -1698,7 +1698,7 @@
   function shareInvoiceWhatsApp() {
     if (!CURRENT_INVOICE) return;
     const inv = CURRENT_INVOICE;
-    const text = `*ALHARBI TRAVEL – OFFICIAL E-INVOICE*\n` +
+    const text = `*ALHARBI TRAVEL â€“ OFFICIAL E-INVOICE*\n` +
       `Invoice: *${inv.invoiceNumber}*\n` +
       `Passenger: *${inv.passengerName}*\n` +
       `PNR: *${inv.pnrNumber}* | Airline: ${inv.airline}\n` +
